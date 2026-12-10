@@ -11,6 +11,4 @@ Build a personal mechanical engineering portfolio that Daniel can edit by prompt
 
 ## Handoff · 2026-12-10
 
-The local index.html presents two publications and links to the Cornell portfolio. Its current design uses paper tones, serif headings and an abstract interference pattern. This design is a draft. The Cornell page returned no readable project text to the search tool. Individual project roles and images still need verification.
-
-The Pages workflow packages index.html and assets/ when present on a push to main or a manual run. Local file checks passed. Published and verified at https://hurmiltonian.github.io/ from main in Hurmiltonian/hurmiltonian.github.io. GitHub Actions run 48660139228 succeeded. Checked the live desktop rendering. Next content step: inspect the Cornell projects and develop a case study from documented work.
+The homepage now includes ten Cornell engineering projects and twenty locally hosted photos and CAD views from the CAD and Magnus Ultralight pages. Captions were checked against the images. The master CV supplied role and measurement details for the pump, gyroscope, Cube Craze and thermal measurement projects. Expandable galleries and full-size image links work without JavaScript. GitHub Pages publishes index.html and assets/ on pushes to main.
