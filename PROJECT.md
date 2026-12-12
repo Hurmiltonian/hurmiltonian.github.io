@@ -28,3 +28,7 @@ Added resume.html with all eight master CV sections, audited against the text of
 ## Interactive project foreground · 2026-12-11
 
 Compared the existing homepage with Aurochs, Bartosz Ciechanowski’s Mechanical Watch and Ben Krasnow’s engineering journal. The introduction now connects Daniel’s Cornell fixture with his UT work. Projects precede the experience summary. The two featured projects have button-operated figure viewers with an HTML-only gallery fallback and reduced-motion support. Corrected the lead thermal chamber photograph 90° clockwise for both inline and full-size viewing.
+
+## Publication-first homepage · 2026-12-11
+
+Compared all 106 nonblank text lines of Daniel’s current CV.docx against the live résumé after normalizing whitespace, bullets and separators. The sole difference was the singular awards heading; restored the source wording. Publications now follow the introduction, followed by dated news including the NSF fellowship, CHIMES presentation and SRC TECHCON presentation in Austin. The hero links to publications.
