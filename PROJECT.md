@@ -20,3 +20,7 @@ Added Daniel’s supplied graduation portrait, Cornell education, UT research, a
 ## Figure galleries · 2026-12-11
 
 Promoted thermal measurement and the gyroscope to the first project row. Eight WebP figures are stored locally. The thermal gallery draws on CHIMES slides 7, 11 and 16 and the senior design report. Gyroscope artwork comes from figures 2 and 3 of the Hur–Young report. The galleries distinguish non-vacuum validation runs from the intended thermal setup and label the gyroscope results as simulations. Impeccable flagged the cream background and unused striped decoration. The revised static scan returned an empty findings list.
+
+## Full résumé and portrait · 2026-12-11
+
+Added resume.html with all eight master CV sections, audited against the text of CV.docx. Résumé navigation and the footer lead there. Removed the external Digication footer link. Enlarged the graduation portrait and added reduced-motion-aware entrance and hover effects. The Pages workflow publishes both HTML pages. Shared Impeccable commands are in AGENTS.md for Claude Code and Codex.
