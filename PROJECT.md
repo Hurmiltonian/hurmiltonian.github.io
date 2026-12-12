@@ -24,3 +24,7 @@ Promoted thermal measurement and the gyroscope to the first project row. Eight W
 ## Full résumé and portrait · 2026-12-11
 
 Added resume.html with all eight master CV sections, audited against the text of CV.docx. Résumé navigation and the footer lead there. Removed the external Digication footer link. Enlarged the graduation portrait and added reduced-motion-aware entrance and hover effects. The Pages workflow publishes both HTML pages. Shared Impeccable commands are in AGENTS.md for Claude Code and Codex.
+
+## Interactive project foreground · 2026-12-11
+
+Compared the existing homepage with Aurochs, Bartosz Ciechanowski’s Mechanical Watch and Ben Krasnow’s engineering journal. The introduction now connects Daniel’s Cornell fixture with his UT work. Projects precede the experience summary. The two featured projects have button-operated figure viewers with an HTML-only gallery fallback and reduced-motion support. Corrected the lead thermal chamber photograph 90° clockwise for both inline and full-size viewing.
