@@ -16,3 +16,7 @@ The homepage now includes ten Cornell engineering projects and twenty locally ho
 ## Update · 2026-12-11
 
 Added Daniel’s supplied graduation portrait, Cornell education, UT research, and Cymer/ASML and Samsung experience from the master CV. The project presentations supplied the gyroscope collaborator and clamp design constraints. UT’s [lab roster](https://sites.utexas.edu/chang/people/) and [fellowship announcement](https://graduate.utexas.edu/news/nsf-graduate-research-fellowships-awarded-51-ut-scholars-22-honorable-mentions) substantiate the affiliation and award. Patent-folder work is pending a public-description decision.
+
+## Figure galleries · 2026-12-11
+
+Promoted thermal measurement and the gyroscope to the first project row. Eight WebP figures are stored locally. The thermal gallery draws on CHIMES slides 7, 11 and 16 and the senior design report. Gyroscope artwork comes from figures 2 and 3 of the Hur–Young report. The galleries distinguish non-vacuum validation runs from the intended thermal setup and label the gyroscope results as simulations. Impeccable flagged the cream background and unused striped decoration. The revised static scan returned an empty findings list.
